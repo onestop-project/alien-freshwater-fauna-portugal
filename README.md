@@ -10,8 +10,8 @@ This repository contains the functionality to standardize the data of [Anastáci
 
 ## Published dataset
 
-* [Dataset on the IPT](<!-- Add the URL of the dataset on the IPT here -->) (not published yet)
-* [Dataset on GBIF](<!-- Add the DOI of the dataset on GBIF here -->) (not published yet)
+* [Dataset on the IPT](https://ipt.gbif.pt/ipt/resource?r=non-native_freshwater_fauna_portugal)
+* [Dataset on GBIF](https://doi.org/10.15468/bqz9s3)
 
 ## Repo structure
 
